@@ -1,0 +1,71 @@
+itemset,length,support_count,support
+Whole Milk 1L,1,1273,0.3182
+Arabica Coffee Beans 250g,1,892,0.223
+Salted Butter 250g,1,793,0.1983
+Brown Bread Loaf,1,790,0.1975
+Farm Eggs (12 Pack),1,776,0.194
+Salted Potato Chips,1,618,0.1545
+Chocolate Chip Cookies,1,610,0.1525
+Cola 1.5L,1,605,0.1512
+Refined Sugar 1kg,1,596,0.149
+Bananas (1 kg),1,494,0.1235
+Greek Yogurt 400g,1,492,0.123
+Cheddar Cheese 200g,1,488,0.122
+Extra Virgin Olive Oil 500ml,1,477,0.1192
+Tomato Pasta Sauce 400g,1,475,0.1187
+Penne Pasta 500g,1,470,0.1175
+Paper Towels (4 Rolls),1,466,0.1165
+Rolled Oats 500g,1,466,0.1165
+Dishwashing Liquid 750ml,1,465,0.1163
+Laundry Detergent 1L,1,452,0.113
+Orange Juice 1L,1,419,0.1047
+Croissant (4 Pack),1,391,0.0978
+Green Tea (25 Bags),1,112,0.028
+Dark Chocolate Bar,1,106,0.0265
+Burger Buns (6 Pack),1,105,0.0262
+Salted Peanuts 250g,1,105,0.0262
+Garlic Bread,1,100,0.025
+Multigrain Bagels,1,100,0.025
+Red Apples (1 kg),1,96,0.024
+Sparkling Water (6 Pack),1,95,0.0238
+Roasted Almonds 200g,1,92,0.023
+"Salted Butter 250g, Whole Milk 1L",2,561,0.1403
+"Brown Bread Loaf, Salted Butter 250g",2,558,0.1395
+"Brown Bread Loaf, Whole Milk 1L",2,557,0.1393
+"Farm Eggs (12 Pack), Whole Milk 1L",2,554,0.1385
+"Farm Eggs (12 Pack), Salted Butter 250g",2,548,0.137
+"Brown Bread Loaf, Farm Eggs (12 Pack)",2,537,0.1343
+"Cola 1.5L, Salted Potato Chips",2,431,0.1077
+"Chocolate Chip Cookies, Cola 1.5L",2,428,0.107
+"Chocolate Chip Cookies, Salted Potato Chips",2,426,0.1065
+"Refined Sugar 1kg, Whole Milk 1L",2,426,0.1065
+"Arabica Coffee Beans 250g, Refined Sugar 1kg",2,424,0.106
+"Arabica Coffee Beans 250g, Whole Milk 1L",2,414,0.1035
+"Bananas (1 kg), Greek Yogurt 400g",2,321,0.0803
+"Greek Yogurt 400g, Rolled Oats 500g",2,313,0.0783
+"Bananas (1 kg), Rolled Oats 500g",2,311,0.0777
+"Dishwashing Liquid 750ml, Laundry Detergent 1L",2,308,0.077
+"Dishwashing Liquid 750ml, Paper Towels (4 Rolls)",2,307,0.0767
+"Cheddar Cheese 200g, Tomato Pasta Sauce 400g",2,303,0.0757
+"Laundry Detergent 1L, Paper Towels (4 Rolls)",2,303,0.0757
+"Cheddar Cheese 200g, Extra Virgin Olive Oil 500ml",2,300,0.075
+"Extra Virgin Olive Oil 500ml, Penne Pasta 500g",2,295,0.0737
+"Penne Pasta 500g, Tomato Pasta Sauce 400g",2,293,0.0732
+"Cheddar Cheese 200g, Penne Pasta 500g",2,292,0.073
+"Extra Virgin Olive Oil 500ml, Tomato Pasta Sauce 400g",2,282,0.0705
+"Arabica Coffee Beans 250g, Orange Juice 1L",2,279,0.0698
+"Croissant (4 Pack), Orange Juice 1L",2,260,0.065
+"Arabica Coffee Beans 250g, Croissant (4 Pack)",2,258,0.0645
+"Brown Bread Loaf, Salted Butter 250g, Whole Milk 1L",3,433,0.1082
+"Brown Bread Loaf, Farm Eggs (12 Pack), Salted Butter 250g",3,427,0.1067
+"Farm Eggs (12 Pack), Salted Butter 250g, Whole Milk 1L",3,414,0.1035
+"Brown Bread Loaf, Farm Eggs (12 Pack), Whole Milk 1L",3,411,0.1027
+"Chocolate Chip Cookies, Cola 1.5L, Salted Potato Chips",3,330,0.0825
+"Arabica Coffee Beans 250g, Refined Sugar 1kg, Whole Milk 1L",3,305,0.0762
+"Dishwashing Liquid 750ml, Laundry Detergent 1L, Paper Towels (4 Rolls)",3,231,0.0578
+"Bananas (1 kg), Greek Yogurt 400g, Rolled Oats 500g",3,226,0.0565
+"Cheddar Cheese 200g, Extra Virgin Olive Oil 500ml, Penne Pasta 500g",3,220,0.055
+"Cheddar Cheese 200g, Penne Pasta 500g, Tomato Pasta Sauce 400g",3,220,0.055
+"Extra Virgin Olive Oil 500ml, Penne Pasta 500g, Tomato Pasta Sauce 400g",3,215,0.0537
+"Cheddar Cheese 200g, Extra Virgin Olive Oil 500ml, Tomato Pasta Sauce 400g",3,214,0.0535
+"Arabica Coffee Beans 250g, Croissant (4 Pack), Orange Juice 1L",3,198,0.0495

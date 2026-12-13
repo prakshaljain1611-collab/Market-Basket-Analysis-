@@ -1,0 +1,4 @@
+discount_tier,basket_count,avg_items_per_basket,avg_gross_amount,avg_net_amount,returned_baskets,return_rate_pct
+No Discount (0%),2115,5.04,21.37,21.37,74,3.5
+Low Discount (5-10%),1335,4.97,21.09,19.54,39,2.92
+High Discount (15-20%),550,5.07,21.84,18.16,37,6.73

@@ -1,0 +1,110 @@
+{
+  "summary_kpis": {
+    "total_baskets": 4000,
+    "total_line_items": 13419,
+    "total_units_sold": 20070,
+    "unique_registered_customers": 500,
+    "total_gross_revenue": 85366.4,
+    "total_net_revenue": 81269.55,
+    "total_gross_profit": 35264.4,
+    "gross_margin_pct": 41.31,
+    "avg_basket_value": 20.32,
+    "avg_items_per_basket": 5.02,
+    "avg_unique_skus_per_basket": 3.35,
+    "return_rate_pct": 3.75,
+    "top_revenue_category": "Dairy",
+    "top_revenue_region": "West",
+    "frequent_itemsets_count": 70,
+    "association_rules_count": 129,
+    "top_rule_by_lift": "Arabica Coffee Beans 250g, Croissant (4 Pack) -> Orange Juice 1L (lift=7.3264, conf=0.7674)",
+    "top_rule_by_support": "Salted Butter 250g -> Whole Milk 1L (sup=0.1403, lift=2.2229)"
+  },
+  "by_category": [
+    {
+      "category": "Bakery",
+      "baskets": 1384,
+      "units_sold": 2210,
+      "gross_revenue": 7804.3,
+      "gross_profit": 3636.4,
+      "gross_margin_pct": 46.59
+    },
+    {
+      "category": "Beverages",
+      "baskets": 1713,
+      "units_sold": 3199,
+      "gross_revenue": 17495.4,
+      "gross_profit": 7244.6,
+      "gross_margin_pct": 41.41
+    },
+    {
+      "category": "Dairy",
+      "baskets": 2409,
+      "units_sold": 5723,
+      "gross_revenue": 22802.7,
+      "gross_profit": 8045.9,
+      "gross_margin_pct": 35.28
+    },
+    {
+      "category": "Fresh Produce",
+      "baskets": 1419,
+      "units_sold": 3713,
+      "gross_revenue": 15785.4,
+      "gross_profit": 6674.4,
+      "gross_margin_pct": 42.28
+    },
+    {
+      "category": "Household",
+      "baskets": 1240,
+      "units_sold": 2971,
+      "gross_revenue": 14154.6,
+      "gross_profit": 6165.35,
+      "gross_margin_pct": 43.56
+    },
+    {
+      "category": "Snacks",
+      "baskets": 1048,
+      "units_sold": 2254,
+      "gross_revenue": 7324.0,
+      "gross_profit": 3497.75,
+      "gross_margin_pct": 47.76
+    }
+  ],
+  "by_region": [
+    {
+      "store_region": "East",
+      "baskets": 964,
+      "net_revenue": 19172.27,
+      "avg_basket_value": 19.89
+    },
+    {
+      "store_region": "North",
+      "baskets": 856,
+      "net_revenue": 17288.47,
+      "avg_basket_value": 20.2
+    },
+    {
+      "store_region": "South",
+      "baskets": 956,
+      "net_revenue": 19859.25,
+      "avg_basket_value": 20.77
+    },
+    {
+      "store_region": "Unknown",
+      "baskets": 80,
+      "net_revenue": 1643.63,
+      "avg_basket_value": 20.55
+    },
+    {
+      "store_region": "West",
+      "baskets": 1144,
+      "net_revenue": 23305.93,
+      "avg_basket_value": 20.37
+    }
+  ],
+  "assumptions": [
+    "All 4,000 cleaned transactions are included in retail and Market Basket KPIs.",
+    "Category gross revenue/profit are pre-discount line totals; total net revenue applies transaction discount_pct.",
+    "Apriori mining uses min_support=0.02, min_confidence=0.30, and min_lift=1.20.",
+    "Missing store_region values are preserved under 'Unknown' rather than dropped."
+  ]
+}

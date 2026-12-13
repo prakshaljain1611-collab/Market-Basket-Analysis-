@@ -1,0 +1,7 @@
+category,baskets_with_category,units_sold,gross_revenue,total_cost,gross_profit,gross_margin_pct,margin_band
+Dairy,2409,5723,22802.7,14756.8,8045.9,35.28,Low Margin
+Beverages,1713,3199,17495.4,10250.8,7244.6,41.41,Medium Margin
+Fresh Produce,1419,3713,15785.4,9111.0,6674.4,42.28,Medium Margin
+Household,1240,2971,14154.6,7989.25,6165.35,43.56,Medium Margin
+Bakery,1384,2210,7804.3,4167.9,3636.4,46.59,High Margin
+Snacks,1048,2254,7324.0,3826.25,3497.75,47.76,High Margin

@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price,unit_cost
+SKU-101,Whole Milk 1L,Dairy,3.20,2.10
+SKU-102,Salted Butter 250g,Dairy,4.50,2.90
+SKU-103,Cheddar Cheese 200g,Dairy,5.20,3.40
+SKU-104,Greek Yogurt 400g,Dairy,3.80,2.30
+SKU-105,Farm Eggs (12 Pack),Dairy,4.10,2.70
+SKU-106,Brown Bread Loaf,Bakery,2.80,1.50
+SKU-107,Croissant (4 Pack),Bakery,4.90,2.60
+SKU-108,Burger Buns (6 Pack),Bakery,3.10,1.70
+SKU-109,Garlic Bread,Bakery,3.60,1.95
+SKU-110,Multigrain Bagels,Bakery,4.20,2.20
+SKU-111,Arabica Coffee Beans 250g,Beverages,8.50,5.10
+SKU-112,Green Tea (25 Bags),Beverages,4.40,2.40
+SKU-113,Cola 1.5L,Beverages,2.50,1.30
+SKU-114,Orange Juice 1L,Beverages,3.90,2.35
+SKU-115,Sparkling Water (6 Pack),Beverages,4.80,2.70
+SKU-116,Salted Potato Chips,Snacks,2.40,1.15
+SKU-117,Chocolate Chip Cookies,Snacks,3.50,1.80
+SKU-118,Roasted Almonds 200g,Snacks,6.80,4.30
+SKU-119,Salted Peanuts 250g,Snacks,3.20,1.75
+SKU-120,Dark Chocolate Bar,Snacks,3.90,2.10
+SKU-121,Bananas (1 kg),Fresh Produce,2.10,1.20
+SKU-122,Red Apples (1 kg),Fresh Produce,3.40,2.00
+SKU-123,Rolled Oats 500g,Fresh Produce,3.70,2.05
+SKU-124,Penne Pasta 500g,Fresh Produce,2.90,1.45
+SKU-125,Tomato Pasta Sauce 400g,Fresh Produce,3.60,1.90
+SKU-126,Extra Virgin Olive Oil 500ml,Fresh Produce,9.20,5.80
+SKU-127,Dishwashing Liquid 750ml,Household,3.80,1.95
+SKU-128,Laundry Detergent 1L,Household,7.90,4.50
+SKU-129,Paper Towels (4 Rolls),Household,5.40,3.10
+SKU-130,Refined Sugar 1kg,Household,2.60,1.55

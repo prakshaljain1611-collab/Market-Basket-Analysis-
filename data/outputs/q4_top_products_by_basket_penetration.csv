@@ -1,0 +1,11 @@
+product_id,product_name,category,basket_appearances,support_pct,total_units_sold,gross_revenue,basket_role
+SKU-101,Whole Milk 1L,Dairy,1273,31.82,1900,6080.0,Anchor Staple
+SKU-111,Arabica Coffee Beans 250g,Beverages,892,22.3,1328,11288.0,Anchor Staple
+SKU-102,Salted Butter 250g,Dairy,793,19.82,1192,5364.0,Anchor Staple
+SKU-106,Brown Bread Loaf,Bakery,790,19.75,1165,3262.0,Anchor Staple
+SKU-105,Farm Eggs (12 Pack),Dairy,776,19.4,1153,4727.3,Anchor Staple
+SKU-116,Salted Potato Chips,Snacks,618,15.45,920,2208.0,Anchor Staple
+SKU-117,Chocolate Chip Cookies,Snacks,610,15.25,881,3083.5,Anchor Staple
+SKU-113,Cola 1.5L,Beverages,605,15.13,928,2320.0,Anchor Staple
+SKU-130,Refined Sugar 1kg,Household,596,14.9,886,2303.6,Core Item
+SKU-121,Bananas (1 kg),Fresh Produce,494,12.35,746,1566.6,Core Item

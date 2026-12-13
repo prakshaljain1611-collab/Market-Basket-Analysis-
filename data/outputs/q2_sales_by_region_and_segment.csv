@@ -1,0 +1,20 @@
+region_name,segment,basket_count,total_net_revenue,avg_basket_value,avg_items_per_basket,return_rate_pct,revenue_tier
+West,Regular,678,13885.66,20.48,5.05,3.69,Tier 1 Revenue
+South,Regular,551,11492.7,20.86,5.13,3.27,Tier 1 Revenue
+East,Regular,546,10843.63,19.86,4.95,4.03,Tier 1 Revenue
+North,Regular,512,10501.93,20.51,5.07,3.13,Tier 1 Revenue
+East,VIP,231,4706.13,20.37,5.03,4.76,Tier 2 Revenue
+West,New,230,4584.68,19.93,4.9,4.78,Tier 2 Revenue
+West,VIP,201,4035.08,20.08,4.9,1.99,Tier 2 Revenue
+South,VIP,182,3967.08,21.8,5.29,2.75,Tier 2 Revenue
+South,New,179,3597.46,20.1,4.99,4.47,Tier 2 Revenue
+North,New,170,3378.21,19.87,5.06,7.06,Tier 2 Revenue
+East,New,152,2991.24,19.68,4.88,4.61,Tier 3 Revenue
+North,VIP,143,2757.32,19.28,4.93,3.5,Tier 3 Revenue
+Unknown,Regular,55,1111.09,20.2,4.67,1.82,Tier 3 Revenue
+South,Guest,44,802.01,18.23,4.36,4.55,Tier 3 Revenue
+West,Guest,35,800.51,22.87,5.4,0.0,Tier 3 Revenue
+North,Guest,31,651.01,21.0,4.84,0.0,Tier 3 Revenue
+East,Guest,35,631.27,18.04,5.03,2.86,Tier 3 Revenue
+Unknown,VIP,14,293.26,20.95,5.36,14.29,Tier 3 Revenue
+Unknown,New,11,239.28,21.75,4.82,0.0,Tier 3 Revenue

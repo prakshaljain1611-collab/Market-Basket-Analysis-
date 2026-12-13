@@ -1,0 +1,68 @@
+<mxfile host="app.diagrams.net" modified="2026-12-13T15:50:00.000Z" agent="Antigravity" version="24.7.17" type="device">
+  <diagram id="er-star-schema" name="ER &amp; Star Schema">
+    <mxGraphModel dx="1420" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Title Banner -->
+        <mxCell id="title_box" value="Market Basket Analysis — Relational ER &amp; Star Schema (Matches sql/schema.sql)" style="text;html=1;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;fillColor=#F5F7FA;strokeColor=#D1D5DB;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="20" width="960" height="44" as="geometry"/>
+        </mxCell>
+
+        <!-- dim_customer -->
+        <mxCell id="dim_customer" value="&lt;b&gt;dim_customer (Customers)&lt;/b&gt;&lt;hr/&gt;&lt;b&gt;PK&lt;/b&gt; customer_id : TEXT&lt;br/&gt;customer_name : TEXT&lt;br/&gt;segment : TEXT (Regular|VIP|New|Guest)&lt;br/&gt;region : TEXT&lt;br/&gt;city : TEXT&lt;br/&gt;signup_date : TEXT" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#E6F4EA;strokeColor=#1B9E77;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="260" height="160" as="geometry"/>
+        </mxCell>
+
+        <!-- dim_date -->
+        <mxCell id="dim_date" value="&lt;b&gt;dim_date (Date Dimension)&lt;/b&gt;&lt;hr/&gt;&lt;b&gt;PK&lt;/b&gt; date_key : INTEGER (YYYYMMDD)&lt;br/&gt;full_date : TEXT (UNIQUE)&lt;br/&gt;year_num, quarter_num, month_num : INTEGER&lt;br/&gt;month_name, day_name : TEXT&lt;br/&gt;day_of_week : INTEGER (1..7)&lt;br/&gt;is_weekend : INTEGER (0|1)" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#E6F4EA;strokeColor=#1B9E77;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="370" width="260" height="165" as="geometry"/>
+        </mxCell>
+
+        <!-- dim_region -->
+        <mxCell id="dim_region" value="&lt;b&gt;dim_region (Store Regions)&lt;/b&gt;&lt;hr/&gt;&lt;b&gt;PK&lt;/b&gt; region_key : INTEGER&lt;br/&gt;region_name : TEXT (UNIQUE)&lt;br/&gt;(North, South, East, West, Unknown)" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#E6F4EA;strokeColor=#1B9E77;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="640" width="260" height="115" as="geometry"/>
+        </mxCell>
+
+        <!-- fact_transactions -->
+        <mxCell id="fact_transactions" value="&lt;b&gt;fact_transactions (Transactions / Baskets)&lt;/b&gt;&lt;hr/&gt;&lt;b&gt;PK&lt;/b&gt; transaction_id : TEXT&lt;br/&gt;&lt;b&gt;FK&lt;/b&gt; date_key : INTEGER -&gt; dim_date&lt;br/&gt;&lt;b&gt;FK&lt;/b&gt; customer_id : TEXT -&gt; dim_customer&lt;br/&gt;&lt;b&gt;FK&lt;/b&gt; region_key : INTEGER -&gt; dim_region&lt;br/&gt;transaction_at : TEXT&lt;br/&gt;payment_method : TEXT&lt;br/&gt;discount_pct : INTEGER (0..100)&lt;br/&gt;is_returned : INTEGER (0|1)&lt;br/&gt;unique_skus, item_count : INTEGER&lt;br/&gt;gross_amount, net_amount : REAL&lt;br/&gt;data_quality_flag : TEXT" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#E8F0FE;strokeColor=#2B5C8F;strokeWidth=2.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="450" y="190" width="320" height="270" as="geometry"/>
+        </mxCell>
+
+        <!-- fact_transaction_items -->
+        <mxCell id="fact_items" value="&lt;b&gt;fact_transaction_items (Transaction Items)&lt;/b&gt;&lt;hr/&gt;&lt;b&gt;PK&lt;/b&gt; line_id : TEXT&lt;br/&gt;&lt;b&gt;FK&lt;/b&gt; transaction_id : TEXT -&gt; fact_transactions&lt;br/&gt;&lt;b&gt;FK&lt;/b&gt; product_id : TEXT -&gt; dim_product&lt;br/&gt;&lt;b&gt;FK&lt;/b&gt; date_key : INTEGER -&gt; dim_date&lt;br/&gt;&lt;b&gt;FK&lt;/b&gt; customer_id : TEXT -&gt; dim_customer&lt;br/&gt;quantity : INTEGER (&gt; 0)&lt;br/&gt;unit_price : REAL (&gt; 0)&lt;br/&gt;line_total : REAL (&gt; 0)&lt;br/&gt;data_quality_flag : TEXT" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#E8F0FE;strokeColor=#2B5C8F;strokeWidth=2.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="450" y="540" width="320" height="225" as="geometry"/>
+        </mxCell>
+
+        <!-- dim_product -->
+        <mxCell id="dim_product" value="&lt;b&gt;dim_product (Products)&lt;/b&gt;&lt;hr/&gt;&lt;b&gt;PK&lt;/b&gt; product_id : TEXT&lt;br/&gt;product_name : TEXT&lt;br/&gt;category : TEXT&lt;br/&gt;unit_price : REAL (&gt; 0)&lt;br/&gt;unit_cost : REAL (&gt; 0, &lt;= unit_price)" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=6;fillColor=#E6F4EA;strokeColor=#1B9E77;strokeWidth=2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="960" y="555" width="280" height="145" as="geometry"/>
+        </mxCell>
+
+        <!-- Relationships (1:N Crow's foot) -->
+        <mxCell id="e_cust_txn" value="1 : N (customer_id)" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmany;startArrow=ERone;endFill=0;startFill=0;strokeWidth=2;strokeColor=#1F2937;" edge="1" parent="1" source="dim_customer" target="fact_transactions">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_date_txn" value="1 : N (date_key)" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmany;startArrow=ERone;endFill=0;startFill=0;strokeWidth=2;strokeColor=#1F2937;" edge="1" parent="1" source="dim_date" target="fact_transactions">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_reg_txn" value="1 : N (region_key)" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmany;startArrow=ERone;endFill=0;startFill=0;strokeWidth=2;strokeColor=#1F2937;" edge="1" parent="1" source="dim_region" target="fact_transactions">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_txn_items" value="1 : N (transaction_id)" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmany;startArrow=ERone;endFill=0;startFill=0;strokeWidth=2.5;strokeColor=#2B5C8F;" edge="1" parent="1" source="fact_transactions" target="fact_items">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_prod_items" value="1 : N (product_id)" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmany;startArrow=ERone;endFill=0;startFill=0;strokeWidth=2;strokeColor=#1F2937;" edge="1" parent="1" source="dim_product" target="fact_items">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_date_items" value="1 : N (date_key)" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmany;startArrow=ERone;endFill=0;startFill=0;strokeWidth=1.5;dashed=1;strokeColor=#4B5563;" edge="1" parent="1" source="dim_date" target="fact_items">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_cust_items" value="1 : N (customer_id)" style="edgeStyle=orthogonalEdgeStyle;endArrow=ERmany;startArrow=ERone;endFill=0;startFill=0;strokeWidth=1.5;dashed=1;strokeColor=#4B5563;" edge="1" parent="1" source="dim_customer" target="fact_items">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

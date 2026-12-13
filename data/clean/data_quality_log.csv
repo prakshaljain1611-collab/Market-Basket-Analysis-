@@ -1,0 +1,22 @@
+issue,rule_applied,rows_affected
+duplicate_customer_ids,Removed duplicate customer_id rows in customers.csv keeping the first record.,0
+inconsistent_customer_segment,"Normalized customer segment casing, whitespace, and abbreviations (Reg/V.I.P) to Regular/VIP/New.",25
+missing_customer_city,Filled missing city values in customers.csv with 'Unknown' instead of dropping rows.,10
+duplicate_product_ids,Removed duplicate product_id rows in products.csv keeping the first record.,0
+exact_duplicate_transactions,Removed exact duplicate rows in transactions.csv keeping the first occurrence.,40
+missing_payment_method,Filled missing payment_method values with 'Unknown' and flagged affected transactions.,81
+inconsistent_payment_text,Trimmed spaces and normalized payment_method variants (Credit Card/E-Wallet) to UPI/Card/Cash/Wallet.,159
+near_duplicate_transactions,Removed remaining duplicate transaction_id rows after text normalization keeping first record.,20
+missing_store_region,Filled missing store_region values with 'Unknown' and flagged rows without dropping.,80
+inconsistent_region_text,"Normalized store_region casing, spaces, and abbreviations (Nrt/Sth/Wst) to North/South/East/West.",160
+inconsistent_transaction_date_format,Parsed DD/MM/YYYY HH:MM transaction_date strings and standardized all timestamps to YYYY-MM-DD HH:MM:SS.,80
+missing_customer_id,Assigned missing customer_id values to guest ID 'CUST-0000' and flagged affected rows.,120
+invalid_unknown_customer_id,Replaced unknown customer_id references not in customers.csv with guest ID 'CUST-0000'.,25
+invalid_discount_pct,Reset out-of-range discount_pct values (< 0 or > 100) to 0 and flagged rows.,30
+duplicate_transaction_items,Removed exact duplicate rows in transaction_items.csv keeping the first occurrence.,90
+invalid_unknown_product_id,Removed line items referencing unknown product_id ('SKU-999') absent from products.csv.,20
+invalid_item_quantity,Reset non-positive quantity values (<= 0) to 1 and flagged affected line items.,45
+missing_item_unit_price,Imputed missing unit_price in transaction_items.csv from products.csv catalog.,220
+invalid_negative_item_price,Replaced negative/invalid unit_price values from products.csv catalog and flagged rows.,30
+duplicate_basket_product_lines,"Checked and removed duplicate (transaction_id, product_id) pairs within a basket.",0
+orphan_transaction_items,Verified all line items match a valid transaction_id in cleaned transactions.csv.,0

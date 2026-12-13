@@ -1,0 +1,29 @@
+test_id,test_name,status,details
+T01,No duplicate customer_id in clean customers.csv,PASS,duplicates=0
+T02,No duplicate product_id in clean products.csv,PASS,duplicates=0
+T03,No duplicate transaction_id in clean transactions.csv,PASS,duplicates=0
+T04,"No duplicate line_id or (transaction_id, product_id) in transaction_items.csv",PASS,"dup_line_id=0, dup_pair=0"
+T05,No duplicate PKs in SQL fact_transactions and fact_transaction_items,PASS,checked SQL fact table PK uniqueness
+T06,No missing required fields in clean customers.csv,PASS,missing=0
+T07,No missing required fields in clean products.csv,PASS,missing=0
+T08,No missing required fields in clean transactions.csv,PASS,missing=0
+T09,No missing required fields in clean transaction_items.csv,PASS,missing=0
+T10,Valid product price & cost (0 < unit_cost <= unit_price),PASS,checked 30 SKUs
+T11,"Valid transaction discount (0-100), return flag (0/1), and net <= gross",PASS,checked 4000 baskets
+T12,"Positive line item quantity, unit_price, and line_total",PASS,checked 13419 line items
+T13,Categorical columns match allowed retail domains,PASS,invalid_values={}
+T14,Apriori association rules meet valid Support/Confidence/Lift ranges,PASS,"rules_count=129, max_lift=7.3264"
+T15,Python basket and line-item counts equal SQL counts,PASS,"baskets=(py:4000, sql:4000), items=(py:13419, sql:13419)"
+T16,Python total_units_sold equals SQL SUM(quantity),PASS,"units=(py:20070, sql:20070)"
+T17,Python gross and net revenue equal SQL totals,PASS,"gross=(py:85366.4, sql:85366.4), net=(py:81269.55, sql:81269.55)"
+T18,Python avg basket value and return rate equal SQL,PASS,"abv=(py:20.32, sql:20.32), ret%=(py:3.75, sql:3.75)"
+T19,FK fact_transactions.date_key -> dim_date.date_key,PASS,unmatched_rows=0
+T20,FK fact_transactions.customer_id -> dim_customer.customer_id,PASS,unmatched_rows=0
+T21,FK fact_transactions.region_key -> dim_region.region_key,PASS,unmatched_rows=0
+T22,FK fact_transaction_items.transaction_id -> fact_transactions.transaction_id,PASS,unmatched_rows=0
+T23,FK fact_transaction_items.product_id -> dim_product.product_id,PASS,unmatched_rows=0
+T24,FK fact_transaction_items.date_key -> dim_date.date_key,PASS,unmatched_rows=0
+T25,Edge case: single-item baskets produce zero self-pairs,PASS,"pairs=1, freq_itemsets=3"
+T26,Edge case: rare items below min_support are pruned by Apriori,PASS,"rare_absent=True, rules=2"
+T27,Edge case: duplicate product lines in a basket do not inflate pair counts,PASS,deduplicated_pair_count=1
+T28,Python and SQL product-pair counts/metrics agree with 0 mismatches,PASS,"py_pairs=430, sql_pairs=430, mismatches=0"
